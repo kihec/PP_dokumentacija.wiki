@@ -1,1 +1,5 @@
-Welcome to the PP_dokumentacija wiki!
+# PROJEKTNI PRAKTIKUM
+
+## Projekt WeatherWise
+
+### Skupina PERROR
