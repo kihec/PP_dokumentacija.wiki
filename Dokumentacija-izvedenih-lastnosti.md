@@ -4,7 +4,7 @@
 * Omogočiti uporabnikom ogled ažurnih podatkov o vremenu za izbrano mesto.
 ### Način implementacije:
 * Pridobivanje podatkov o vremenu: Implementiramo funkcionalnost za pridobivanje ažurnih podatkov o vremenu iz zanesljive vremenske storitve ali API-ja.
-* Izbor mesta: Uporabnik lahko izbere želeno mesto iz seznama ali vpiše ime mesta v iskalno polje.
+* Izbor mesta: Uporabnik lahko izbere želeno mesto iz seznama.
 * Prikaz podatkov o vremenu: Izbrane vremenske podatke (temperatura, vlaga, hitrost vetra, itd.) prikažemo uporabniku v preglednem formatu na spletni strani.
 
 # Podopravilo: Implementacija grafičnega prikaza temperature
